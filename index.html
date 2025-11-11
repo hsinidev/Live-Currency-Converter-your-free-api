@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Live Currency Converter | Instant & Accurate Forex Rates</title>
+    <meta name="description" content="Use our free, real-time currency converter to get instant and accurate exchange rates for major world currencies. No API key required. Fast, reliable, and user-friendly." />
+    <meta name="keywords" content="currency converter, live exchange rates, forex, real-time currency, usd to eur, currency exchange, finance tool, free currency converter" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://live-currency-converter.example.com/" />
+    <meta name="theme-color" content="#06B6D4">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://live-currency-converter.example.com/">
+    <meta property="og:title" content="Live Currency Converter | Instant & Accurate Forex Rates">
+    <meta property="og:description" content="Use our free, real-time currency converter to get instant and accurate exchange rates for major world currencies. No API key required. Fast, reliable, and user-friendly.">
+    <meta property="og:image" content="https://live-currency-converter.example.com/social-preview.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://live-currency-converter.example.com/">
+    <meta property="twitter:title" content="Live Currency Converter | Instant & Accurate Forex Rates">
+    <meta property="twitter:description" content="Use our free, real-time currency converter to get instant and accurate exchange rates for major world currencies. No API key required. Fast, reliable, and user-friendly.">
+    <meta property="twitter:image" content="https://live-currency-converter.example.com/social-preview.png">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom animated cosmic background */
+      @keyframes move-twinkle-back {
+          from { background-position: 0 0; }
+          to { background-position: -10000px 5000px; }
+      }
+
+      #cosmic-background {
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          width: 100vw;
+          height: 100vh;
+          z-index: -1;
+          background: #000 url(https://www.transparenttextures.com/patterns/stardust.png);
+          animation: move-twinkle-back 200s linear infinite;
+      }
+
+      body {
+          -ms-overflow-style: none; /* IE and Edge */
+          scrollbar-width: none; /* Firefox */
+      }
+      body::-webkit-scrollbar {
+          display: none; /* Chrome, Safari, and Opera */
+      }
+    </style>
+    
+    <!-- JSON-LD Schema for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "url": "https://live-currency-converter.example.com/",
+          "name": "Live Currency Converter",
+          "description": "A modern, real-time currency converter application that fetches live exchange rate data.",
+          "publisher": {
+            "@type": "Organization",
+            "name": "HSINI MOHAMED",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://live-currency-converter.example.com/favicon.svg"
+            }
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Live Currency Converter Tool",
+          "operatingSystem": "All",
+          "applicationCategory": "FinanceApplication",
+          "offers": {
+            "@type": "Offer",
+            "price": "0"
+          },
+          "description": "Instantly convert between major world currencies using real-time exchange rate data from a free, public API."
+        },
+        {
+          "@type": "Article",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://live-currency-converter.example.com/#article"
+          },
+          "headline": "The Ultimate Guide to Forex Markets, Exchange Rate APIs, and Real-Time Financial Data",
+          "author": {
+            "@type": "Person",
+            "name": "HSINI MOHAMED"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "HSINI MOHAMED",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://live-currency-converter.example.com/favicon.svg"
+            }
+          },
+          "articleSection": "Finance, Technology, Global Trade",
+          "keywords": "forex, exchange rate, api, real-time data, currency conversion, global trade, financial markets",
+          "articleBody": "In an increasingly interconnected world, the flow of capital across borders is more significant than ever. At the heart of this global economy lies the foreign exchange market, a dynamic and complex system that determines the value of every currency."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the Forex market?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Forex (foreign exchange) market is a global, decentralized market for the trading of currencies. It is the largest and most liquid financial market in the world, where currencies are bought, sold, and exchanged at determined or current prices."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How are exchange rates determined?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Exchange rates are determined by the forces of supply and demand in the Forex market. Key factors influencing these forces include a country's interest rates, inflation rates, economic performance, political stability, and market speculation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What API does this tool use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "This converter uses the Frankfurter.app API, a free, open-source service that provides exchange rates published by the European Central Bank. It doesn't require an API key, allowing for instant, hassle-free access to currency data."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this currency converter free to use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, this tool is completely free to use. It utilizes a public, open-source API for exchange rate data, so no sign-up or API key is required."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="cosmic-background"></div>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
